@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Table</title>
+
+	<style>
+		table, tr, th, td
+		{
+			border: 2px solid orangered;
+			border-collapse: collapse;
+		}
+		th, td
+		{
+			padding: 45px;
+		}
+		th
+		{
+			background-color: blueviolet;
+			color: beige;
+			
+
+		}
+		td:nth-child(odd)
+		{
+			background-color: sandybrown;
+		}
+		td:nth-child(even)
+		{
+			background-color: pink;
+
+		}
+
+		
+		td
+		{
+			text-align: center;
+		}
+		td:hover
+		{
+			background-color: peachpuff;
+
+		}
+	</style>
+
+
+
+
+</head>
+<body>
+
+	<h1>Basic table</h1>
+
+	<table style="width:100%">
+		<caption>Table 1: Basic HTML Table</caption>
+		<tr>
+			<th style="width:20%">Name</th>
+			<th style="width:15%">Student ID</th>
+			<th style="width:45%">Picture</th>
+			<th style="width:30%">Phone Number</th>
+		</tr>
+
+		<tr>
+			<td>Nur Maisarah</td>
+			<td>2023457928</td>
+			<td><img src="image/flower.png" style="height: 100px;"></td>
+			<td>012345678</td>
+
+
+		</tr>
+
+		<tr style="height:250px">
+			<td>Nur Maisarah</td>
+			<td>2023457928</td>
+			<td><img src="image/earth.jpeg" style="height: 100px;"></td>
+			<td>012345678</td>
+
+
+		</tr>
+
+		<tr>
+			<td>Nur Maisarah</td>
+			<td>2023457928</td>
+			<td><img src="image/bird.jpeg" style="height: 100px;"></td>
+			<td>012345678</td>
+
+
+		</tr>
+
+
+
+
+	</table>
+
+	<h1>Colspan</h1>
+
+	<table style="width: 100%;">
+
+		<tr>
+			<th>Name</th>
+			<th>Student ID</th>
+			<th colspan="3">Subject</th>
+		</tr>
+
+		<tr>
+			<td>Nur Maisarah</td>
+			<td>10202020</td>
+			<td>IMS456</td>
+			<td>IMS457</td>
+			<td>IMD311</td>
+		</tr>
+		
+	</table>
+
+	<h2>Rowspan</h2>
+
+	<table style="width:70%">
+
+		<tr>
+			<th>Name</th>
+			<td>Mai</td>
+		</tr>
+		
+
+		<tr>
+			<th rowspan="2">Email</th>
+			<td>mai@gmail.com</td>
+
+		</tr>
+
+		<tr>
+			<td>nuraiana@gmail.com</td>
+		</tr>
+
+		<tr>
+			<td>Alamat</td>
+			<td rowspan="2">Kelantan</td>
+		</tr>
+
+		<tr>
+			<th>Alamat Surat</th>
+		</tr>
+	</table>
+
+</body>
+</html>
